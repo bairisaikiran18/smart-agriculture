@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+
+    <style>
+        body {
+            background-image: url('https://media.gettyimages.com/id/1185990377/photo/large-agricultural-irrigation-machine-spraying-the-corn-crops-with-water.jpg?s=612x612&w=0&k=20&c=PMcbIG1Oi0ZnXUGkORGm_1RckEWDCkn5ryCdGD5wT2w='); /* Add a semicolon here */
+            background-size: cover;
+            background-position: center;
+            font-family: 'Arial', sans-serif; /* Add your preferred font-family */
+            color: #333; /* Set text color */
+            padding: 20px; /* Add some padding */
+            margin: 0; /* Remove default margin */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh; /* Ensure full height of the viewport */
+        }
+
+        h1, p, a {
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        h1 {
+            color: Black; /* Set heading color */
+        }
+
+        p {
+            background-color: lightblue; /* Add a semi-transparent white background to result text */
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        a {
+            text-decoration: none;
+            color: #007BFF; /* Set link color */
+            border: 1px solid #007BFF; /* Add border to the link */
+            padding: 8px 16px; /* Add padding to the link */
+            border-radius: 4px; /* Add border-radius to the link */
+            transition: background-color 0.3s ease; /* Smooth transition for background color on hover */
+        }
+
+        a:hover {
+            background-color: #007BFF; /* Change background color on hover */
+            color: #fff; /* Change text color on hover */
+        }
+    </style>
+</head>
+<body>
+    <h1>Prediction Result</h1>
+    <p>Action: {{ result.action }}</p>
+    {% if result.action == 'Turn on the pump' %}
+        <p>Number of Liters to be Watered: {{ result.liters }}</p>
+        <p>Days to Pour Again: {{ result.days_to_pour_again }}</p>
+    {% endif %}
+    <a href="/">Go back</a>
+</body>
+</html>

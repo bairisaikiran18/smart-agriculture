@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML Pump Prediction</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-image: url('https://media.gettyimages.com/id/528810264/photo/cotton-plant.jpg?s=612x612&w=0&k=20&c=yUTLcTCmOknc3m36X59z1Z1zaSAxStsr5OSCYnUjq0s='); /* Replace with the actual path to your image */
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        h1 {
+            color: black;
+        }
+
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 16px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        select{
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 16px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #007BFF;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>ML Pump Prediction</h1>
+    <form method="post" action="/predict">
+        <label for="crop">Crop:</label>
+        <select id="options" name="crop" placeholder = "Enter crop">
+            <option value="Sugarcane">Sugarcane</option>
+            <option value="Wheat">Wheat</option>
+            <option value="cotton">Cotton</option>
+            <option value="Sunflower">Sunflower</option>
+            <option value="Soybean">Soyabean</option>
+            <option value="Rice">Rice</option>
+        </select>
+
+        <label for="moisture">Moisture:</label>
+        <input type="text" name="moisture" placeholder="Enter moisture" required>
+
+        <label for="temp">Temperature:</label>
+        <input type="text" name="temp" placeholder="Enter temperature" required>
+
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html>

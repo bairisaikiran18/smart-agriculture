@@ -1,0 +1,9 @@
+conda create -n Major python==3.9.13
+conda activate Major
+pip install Flask==2.2.5
+pip install numpy==1.21.5
+pip install pandas==1.4.4
+pip install scipy==1.9.1
+pip install scikit-learn==1.0.2
+conda install spyder==5.1.5
+
